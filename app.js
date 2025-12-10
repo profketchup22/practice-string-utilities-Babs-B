@@ -1,12 +1,3 @@
-/*
-2. Test the Module in app.js:
-○ Import the stringUtils.js module into app.js.
-○ Test each function with different string inputs and log the results to
-the console.
-3. Ensure Reusability:
-○ Design the module functions to handle edge cases, such as empty
-strings or undefined inputs.
-*/
 // app.js
 const { capitalize, reverse, contains } = require('./stringUtils');
 

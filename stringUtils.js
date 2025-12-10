@@ -1,19 +1,3 @@
-/*
-1. Create a new project folder named string-utilities.
-2. Inside the folder, create the following files:
-○ stringUtils.js: This will be the custom module.
-○ app.js: This will be the main file where the module is tested.
-
-Part 2: Practicing String Utilities
-1. Create the stringUtils.js Module:
-○ Define and export the following functions:
-■ capitalize(str): Converts the first letter of a string to
-uppercase.
-■ reverse(str): Reverses the characters in a string.
-■ contains(str, substr): Checks if a substring exists within a
-string and returns true or false.
-*/
-
 // stringUtils.js
 //// Small helper to ensure we always work with strings
 
@@ -31,6 +15,7 @@ function capitalize(str) {
 // Function to reverse the characters in a string
 function reverse(str) {
     str = toSafeString(str);
+    
 // split into array, reverse, join back
     return str.split('').reverse().join('');
 }
